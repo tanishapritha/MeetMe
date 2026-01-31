@@ -2,6 +2,8 @@
 
 Enterprise-grade meeting intelligence platform. Real-time transcription, document-grounded insights, and proactive context injection.
 
+![MeetMe Dashboard](./ss1.png)
+
 ## Stack
 - **Framework:** Next.js 14 (App Router)
 - **Intelligence:** OpenRouter / Gemini
